@@ -53,7 +53,7 @@ export default function SectionHero({
   }, [activeImages]);
 
   return (
-    <section className="relative h-[100dvh] overflow-hidden bg-black">
+    <section className="relative h-[100svh] overflow-hidden bg-black">
       <style>{`
         @keyframes hRise { from { opacity:0; transform: translateY(42px); } to { opacity:1; transform: translateY(0); } }
         @keyframes hFade { from { opacity:0; } to { opacity:1; } }

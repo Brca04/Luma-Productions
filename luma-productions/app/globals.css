@@ -4,13 +4,22 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  /* `overflow-x: hidden` on <html> makes iOS Safari treat it as a scroll
+     container, which causes scroll jank and breaks position: sticky.
+     `clip` prevents horizontal overflow without that side effect. */
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
   font-family: Arial, Helvetica, sans-serif;
   padding-bottom: env(safe-area-inset-bottom, 0px);
-  overflow-x: hidden;
+  overflow-x: clip;
   width: 100%;
   max-width: 100%;
 }
