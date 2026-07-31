@@ -117,7 +117,10 @@ export default function RootLayout({
       "Fotografija krštenja",
       "Photobooth najam",
     ],
-    sameAs: ["https://www.instagram.com/lumaproductions__/"],
+    sameAs: [
+      "https://www.instagram.com/lumaproductions__/",
+      "https://www.tiktok.com/@lumaproductions__",
+    ],
   };
 
   return (
