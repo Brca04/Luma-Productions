@@ -29,8 +29,6 @@ export const metadata: Metadata = {
 type PricingPlan = {
   name: string;
   price: string;
-  imageSrc: string;
-  imageAlt?: string;
   features: string[];
   highlighted?: boolean;
 };
@@ -42,7 +40,6 @@ export default function Photobooth() {
     {
       name: 'Basic',
       price: '300€',
-      imageSrc: '/prikaz.webp',
       features: [
         '3 sata najma',
         'Neograničen ispis fotografija',
@@ -53,7 +50,6 @@ export default function Photobooth() {
     {
       name: 'Standard',
       price: '400€',
-      imageSrc: '/prikaz2.webp',
       highlighted: true,
       features: [
         '4 sata najma',
@@ -67,7 +63,6 @@ export default function Photobooth() {
     {
       name: 'Premium',
       price: '600€',
-      imageSrc: '/prikaz3.webp',
       features: [
         '6 sati najma',
         'Neograničeni fizički ispisi',

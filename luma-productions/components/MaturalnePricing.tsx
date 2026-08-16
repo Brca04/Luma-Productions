@@ -42,7 +42,7 @@ const GROUPS: Group[] = [
       {
         title: "Foto",
         accent: "#2",
-        price: "4",
+        price: "5",
         unit: "maturantu",
         features: [
           "1 fotograf",

@@ -15,9 +15,8 @@ const HERO_IMAGES = [
 
 // Portrait crops that fit tall phone screens better.
 const HERO_IMAGES_MOBILE = [
-  "/vjencanja/Stjepan%26Lucija/Stjepan%26Lucija-141.jpg",
-  "/maturalne/geodetska/MaturalnaVe%C4%8Der_%20Geodetska%20-%201.jpg",
-  "/krstenja/Andro/Sveto_kr%C5%A1tenje_Andro%20%20-%201.jpg",
+  "/heroHompage/mobile/Lucija%26Ante-159.jpg",
+  "/heroHompage/mobile/Lucija%26Ante-182.jpg",
 ];
 
 export default function Home() {

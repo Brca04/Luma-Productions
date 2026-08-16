@@ -10,13 +10,15 @@ import { maturalneItems } from './data';
 
 // Redoslijed prikaza galerija u fotogaleriji.
 const GALLERY_ORDER = [
-  'opca-privatna-gimnazija',
   'spogi',
+  'zdravstveno-uciliste-zagreb',
+  'xvi-gimnazija',
+  'opca-privatna-gimnazija',
+  'graditeljsko-tehnicka-skola',
   'gimnazija-sesvete',
   'geodetska-skola',
-  'graditeljsko-tehnicka-skola',
-  'marko-antun-de-dominis',
   'gimnazija-antuna-vrancica',
+  'marko-antun-de-dominis',
   'strukovna-skola-ruder-boskovic',
 ];
 

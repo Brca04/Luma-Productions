@@ -22,8 +22,6 @@ export const metadata: Metadata = {
 type PricingPlan = {
   name: string;
   price: string;
-  imageSrc: string;
-  imageAlt?: string;
   features: string[];
   highlighted?: boolean;
 };
@@ -34,7 +32,6 @@ export default function SvetoKrstenje() {
     {
       name: 'Luma #1',
       price: '150€',
-      imageSrc: '/krstenje.webp',
       features: [
         'Pokrivenost obreda u crkvi',
         'Do 150 digitalno obrađenih fotografija',
@@ -45,7 +42,6 @@ export default function SvetoKrstenje() {
     {
       name: 'Luma #2',
       price: '200€',
-      imageSrc: '/prikaz.webp',
       highlighted: true,
       features: [
         'Obred u crkvi i slavlje',
@@ -58,7 +54,6 @@ export default function SvetoKrstenje() {
     {
       name: 'Luma #3',
       price: '250€',
-      imageSrc: '/prikaz2.webp',
       features: [
         'Cjelodnevna pokrivenost',
         'Obiteljski portreti i reportaža',

@@ -38,7 +38,7 @@ const ADDONS: Record<string, string[]> = {
 const SERVICE_LABELS: Record<string, string> = {
   vjencanje: "Vjenčanje",
   maturalna: "Maturalna večer",
-  krstenje: "Krštenje / Photobooth",
+  krstenje: "Photobooth",
   "sveto-krstenje": "Sveto krštenje",
   ostalo: "Ostalo",
 };
@@ -243,7 +243,7 @@ export default function KontaktClient() {
                         <option value="">Odaberite...</option>
                         <option value="vjencanje">Vjenčanje</option>
                         <option value="maturalna">Maturalna večer</option>
-                        <option value="krstenje">Krštenje / Photobooth</option>
+                        <option value="krstenje">Photobooth</option>
                         <option value="sveto-krstenje">Sveto krštenje</option>
                         <option value="ostalo">Ostalo</option>
                       </select>

@@ -76,7 +76,7 @@ export default function WeddingGalleryCarousel({
         <div
           ref={scrollRef}
           onScroll={updateScrollState}
-          className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 pl-8 pr-6 sm:pl-16 sm:pr-10 lg:pl-32 lg:pr-16 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+          className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 pl-4 pr-4 scroll-pl-4 sm:pl-6 sm:pr-6 sm:scroll-pl-6 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
         >
           {cards.map((card) => (
             <Link
@@ -135,7 +135,7 @@ export default function WeddingGalleryCarousel({
         </div>
 
         {/* Arrow controls */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 flex justify-end gap-2">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 flex justify-center gap-2">
           <button
             type="button"
             onClick={() => scrollByCard("left")}

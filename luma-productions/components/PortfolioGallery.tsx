@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 export type PortfolioGalleryImage = {
@@ -23,6 +23,26 @@ type PortfolioGalleryProps = {
   altKeyword?: string;
 };
 
+/**
+ * Number of masonry columns, matching the Tailwind breakpoints used below
+ * (1 col < 640px, 2 cols < 1024px, 3 cols above).
+ */
+function useColumnCount() {
+  const [count, setCount] = useState(3);
+
+  useEffect(() => {
+    const compute = () => {
+      const w = window.innerWidth;
+      setCount(w >= 1024 ? 3 : w >= 640 ? 2 : 1);
+    };
+    compute();
+    window.addEventListener("resize", compute);
+    return () => window.removeEventListener("resize", compute);
+  }, []);
+
+  return count;
+}
+
 export default function PortfolioGallery({
   title,
   category,
@@ -35,6 +55,19 @@ export default function PortfolioGallery({
   const altFor = (i: number) =>
     `${title} — ${altKeyword ?? category} — fotografija ${i + 1}`;
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  // Deal the photos out round-robin so that reading order runs left-to-right,
+  // top-to-bottom while scrolling (CSS `columns` would fill each column
+  // top-to-bottom instead, scrambling the order).
+  const columnCount = useColumnCount();
+  const columns = useMemo(() => {
+    const cols: { img: PortfolioGalleryImage; index: number }[][] = Array.from(
+      { length: columnCount },
+      () => []
+    );
+    images.forEach((img, index) => cols[index % columnCount].push({ img, index }));
+    return cols;
+  }, [images, columnCount]);
 
   const closeLightbox = () => setLightboxIndex(null);
   const showPrev = () =>
@@ -89,43 +122,47 @@ export default function PortfolioGallery({
 
       {/* Masonry grid — keeps each photo's natural orientation */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
-        <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 md:gap-6">
-          {images.map((img, i) => (
-            <button
-              key={img.src + i}
-              type="button"
-              onClick={() => setLightboxIndex(i)}
-              className="group relative mb-4 md:mb-6 block w-full break-inside-avoid overflow-hidden rounded-2xl bg-gray-100 cursor-pointer"
-              aria-label={`Otvori fotografiju ${i + 1}`}
-            >
-              {img.width && img.height ? (
-                <Image
-                  src={img.src}
-                  alt={img.caption ?? altFor(i)}
-                  width={img.width}
-                  height={img.height}
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  quality={80}
-                  className="w-full h-auto transition-transform duration-700 ease-out group-hover:scale-105"
-                />
-              ) : (
-                <div className="relative aspect-[3/4]">
-                  <Image
-                    src={img.src}
-                    alt={img.caption ?? altFor(i)}
-                    fill
-                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    quality={80}
-                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                  />
-                </div>
-              )}
-              {img.caption && (
-                <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
-                  <p className="text-white text-sm font-light">{img.caption}</p>
-                </div>
-              )}
-            </button>
+        <div className="flex gap-4 md:gap-6 items-start">
+          {columns.map((column, colIndex) => (
+            <div key={colIndex} className="flex-1 min-w-0 flex flex-col gap-4 md:gap-6">
+              {column.map(({ img, index: i }) => (
+                <button
+                  key={img.src + i}
+                  type="button"
+                  onClick={() => setLightboxIndex(i)}
+                  className="group relative block w-full overflow-hidden rounded-2xl bg-gray-100 cursor-pointer"
+                  aria-label={`Otvori fotografiju ${i + 1}`}
+                >
+                  {img.width && img.height ? (
+                    <Image
+                      src={img.src}
+                      alt={img.caption ?? altFor(i)}
+                      width={img.width}
+                      height={img.height}
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      quality={80}
+                      className="w-full h-auto transition-transform duration-700 ease-out group-hover:scale-105"
+                    />
+                  ) : (
+                    <div className="relative aspect-[3/4]">
+                      <Image
+                        src={img.src}
+                        alt={img.caption ?? altFor(i)}
+                        fill
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                        quality={80}
+                        className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                  {img.caption && (
+                    <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                      <p className="text-white text-sm font-light">{img.caption}</p>
+                    </div>
+                  )}
+                </button>
+              ))}
+            </div>
           ))}
         </div>
       </section>

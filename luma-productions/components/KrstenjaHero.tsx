@@ -1,7 +1,7 @@
 import SectionHero from "./SectionHero";
 
 const heroImages = ["/heroPhotobooth/desktop/MaturalnaVe%C4%8Der_%20GGG%20-%20472.jpg"];
-const heroImagesMobile = ["/heroPhotobooth/mobile/MaturalnaVe%C4%8Der_%20GGG%20-%20472.jpg"];
+const heroImagesMobile = ["/heroPhotobooth/mobile/LumaProductions_Photobooth%20-%2056.jpg"];
 
 export default function KrstenjaHero() {
   return (

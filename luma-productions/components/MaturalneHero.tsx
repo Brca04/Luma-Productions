@@ -21,7 +21,7 @@ export default function MaturalneHero() {
         {/* Portrait crop for phones */}
         <source
           media="(max-width: 767px)"
-          srcSet="/heroMaturalne/mobile/LumaProductions_Photobooth%20-%2056.jpg"
+          srcSet="/heroMaturalne/mobile/vii-gimnazija-11.jpg"
         />
         <img
           src="/heroHompage/desktop/MaturalnaVe%C4%8Der_%20%C5%A0pogi%20-%20317.jpg"
