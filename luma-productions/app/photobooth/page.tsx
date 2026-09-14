@@ -42,8 +42,7 @@ export default function Photobooth() {
       price: '300€',
       features: [
         '3 sata najma',
-        'Neograničen ispis fotografija',
-        'Online galerija sa svim fotografijama',
+        'Ispis fotografija do 300 komada',
         'Asistent za pomoć i postavljanje',
       ],
     },
@@ -53,10 +52,9 @@ export default function Photobooth() {
       highlighted: true,
       features: [
         '4 sata najma',
-        'Neograničeni fizički ispisi',
+        'Ispis fotografija do 500 komada',
         'Prošireni set rekvizita',
         'Izbor pozadine po želji',
-        'Online galerija sa svim fotografijama',
         'Asistent za pomoć i postavljanje',
       ],
     },
@@ -65,11 +63,10 @@ export default function Photobooth() {
       price: '600€',
       features: [
         '6 sati najma',
-        'Neograničeni fizički ispisi',
+        'Neograničen broj fotografija',
         'Custom brendirani layout',
         'Izbor pozadine po želji',
         'Premium set rekvizita',
-        'Online galerija i USB',
         'Asistent za pomoć i postavljanje',
       ],
     },
@@ -129,14 +126,15 @@ export default function Photobooth() {
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
                 Photobooth je kutak na proslavi oko kojeg se uvijek okupi
                 najviše smijeha. Od vjenčanja i maturalnih večeri do
-                korporativnih događanja i privatnih slavlja, a gosti stvaraju
+                korporativnih događanja i privatnih slavlja, gosti stvaraju
                 uspomene koje odmah mogu ponijeti kući.
               </p>
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
-                Svaki paket uključuje dostavu, postavljanje i operatera koji
+                Svaki paket uključuje dostavu, postavljanje i asistenta koji
                 brine o svemu dok se vi opuštate i uživate u slavlju. Pozadine,
-                dizajn ispisa i rekvizite prilagođavamo temi događaja, a sve
-                fotografije dobivate i u digitalnoj galeriji odmah nakon eventa.
+                dizajn ispisa i rekvizite prilagođavamo temi događaja, a na
+                upit, fotografije možete dobiti i u digitalnoj galeriji odmah
+                nakon eventa.
               </p>
             </div>
           </div>

@@ -143,13 +143,17 @@ export default function Home() {
             {/* Right — paragraphs */}
             <div className="space-y-6 max-w-2xl lg:pt-2">
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
-                Iza LumaProductions-a stoji mladi tim.
+                Iza Luma Productions-a stoji mladi tim posvećen hvatanju
+                trenutaka koji se ne ponavljaju.
               </p>
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
                 Kroz maturalne večeri, vjenčanja, krštenja i komercijalne
-                projekte shvatili smo jedno, najbolji kadrovi nastaju kad
-                zaboraviš da smo tu, u onom pogledu, smijehu ili suzi koja
-                proleti u sekundi.
+                projekte naučili smo hvatati jedinstvene kadrove, oni koji
+                nastaju u osmijehu ili suzi koja proleti u sekundi.
+              </p>
+              <p className="text-lg text-gray-600 leading-[1.8] font-light">
+                Spajamo moderne trendove i tehničku preciznost kako bismo
+                Vaše najvažnije uspomene zabilježili zauvijek.
               </p>
             </div>
           </div>

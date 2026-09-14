@@ -35,7 +35,7 @@ export default function SvetoKrstenje() {
       features: [
         'Pokrivenost obreda u crkvi',
         'Do 150 digitalno obrađenih fotografija',
-        'Online galerija',
+        'Isporuka materijala putem online galerije',
         'Isporuka unutar 3 dana',
       ],
     },
@@ -44,10 +44,10 @@ export default function SvetoKrstenje() {
       price: '200€',
       highlighted: true,
       features: [
-        'Obred u crkvi i slavlje',
-        'Obiteljski portreti',
+        'Obred u crkvi',
+        'Fotografiranje doma ili u restoranu',
         'Do 300 digitalno obrađenih fotografija',
-        'Online galerija i USB',
+        'Isporuka materijala putem online galerije',
         'Isporuka unutar 3 dana',
       ],
     },
@@ -55,11 +55,9 @@ export default function SvetoKrstenje() {
       name: 'Luma #3',
       price: '250€',
       features: [
-        'Cjelodnevna pokrivenost',
-        'Obiteljski portreti i reportaža',
+        'Fotografiranje obreda u crkvi, doma i u restoranu',
         'Do 500 digitalno obrađenih fotografija',
-        'Tiskani foto album',
-        'Online galerija i USB',
+        'Isporuka materijala putem online galerije',
         'Isporuka unutar 3 dana',
       ],
     },
@@ -94,16 +92,14 @@ export default function SvetoKrstenje() {
 
             <div className="space-y-6 max-w-2xl lg:pt-2">
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
-                Krštenje je jedan od najvažnijih dana u životu vašeg djeteta i
-                obitelji. Fotografiramo diskretno i s poštovanjem prema obredu,
-                od dolaska u crkvu i svetog čina do zagrljaja i suza radosnica
-                koje slijede.
+                Krštenje je jedan od najvažnijih dana u životu vašeg djeteta.
+                Fotografiramo s poštovanjem prema obredu, od dolaska u crkvu i
+                svetog čina do zagrljaja i suza radosnica koje slijede.
               </p>
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
-                Uz obred, snimamo i obiteljske portrete te opuštene reportažne
-                trenutke sa slavlja. Sve fotografije pažljivo obrađujemo i
-                dostavljamo u digitalnoj galeriji, a po želji i u tiskanom
-                albumu koji ostaje trajna uspomena.
+                Sve fotografije pažljivo obrađujemo i dostavljamo u digitalnoj
+                galeriji, a po želji i u tiskanom albumu koji ostaje trajna
+                uspomena.
               </p>
             </div>
           </div>

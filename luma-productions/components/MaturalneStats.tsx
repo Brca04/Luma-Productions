@@ -41,8 +41,10 @@ function StatItem({ stat, run }: { stat: Stat; run: boolean }) {
   return (
     <div className="text-center">
       <div className="text-5xl md:text-6xl font-semibold tracking-tight text-gray-900">
-        <span className="text-[#BE9E5C]">{value.toLocaleString("hr-HR")}</span>
-        {stat.suffix ?? ""}
+        <span className="text-[#BE9E5C]">
+          {value.toLocaleString("hr-HR")}
+          {stat.suffix ?? ""}
+        </span>
       </div>
       <p className="mt-3 text-sm md:text-base uppercase tracking-[0.14em] text-gray-500 font-medium">
         {stat.label}

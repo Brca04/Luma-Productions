@@ -13,7 +13,7 @@ type MaturalneCTAProps = {
 
 export default function MaturalneCTA({
   eyebrow = "Vaša večer, naš zadatak",
-  heading = "Rezervirajte vaš datum",
+  heading = "Rezervirajte svoj datum",
   subtitle = "Slobodnih termina je sve manje, osigurajte termin za svoj razred na vrijeme.",
 }: MaturalneCTAProps = {}) {
   return (
@@ -55,7 +55,7 @@ export default function MaturalneCTA({
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
           style={{
             fontFamily: "Georgia, 'Times New Roman', serif",
-            fontSize: "clamp(2.75rem, 7vw, 4.75rem)",
+            fontSize: "clamp(2.25rem, 5.5vw, 3.75rem)",
             fontWeight: 500,
             lineHeight: 1.08,
             letterSpacing: "-0.01em",
@@ -114,19 +114,16 @@ export default function MaturalneCTA({
               letterSpacing: "0.14em",
               textTransform: "uppercase",
               textDecoration: "none",
-              boxShadow: "0 8px 24px -6px rgba(190,158,92,0.55)",
               transition: "background 0.25s, transform 0.2s, box-shadow 0.25s",
               WebkitTapHighlightColor: "transparent",
             }}
             onMouseEnter={(e) => {
               (e.currentTarget as HTMLAnchorElement).style.background = "#a9884a";
               (e.currentTarget as HTMLAnchorElement).style.transform = "translateY(-2px)";
-              (e.currentTarget as HTMLAnchorElement).style.boxShadow = "0 12px 30px -6px rgba(190,158,92,0.65)";
             }}
             onMouseLeave={(e) => {
               (e.currentTarget as HTMLAnchorElement).style.background = GOLD;
               (e.currentTarget as HTMLAnchorElement).style.transform = "translateY(0)";
-              (e.currentTarget as HTMLAnchorElement).style.boxShadow = "0 8px 24px -6px rgba(190,158,92,0.55)";
             }}
           >
             Pošalji upit

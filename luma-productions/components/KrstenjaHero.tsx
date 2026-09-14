@@ -9,7 +9,7 @@ export default function KrstenjaHero() {
       eyebrow="Photobooth · Zagreb · Eventi"
       titleTop="Najam"
       titleBottom="Photobooth-a"
-      description="Podignite atmosferu na višu razinu uz photobooth. Gosti stvaraju uspomene kroz smijeh i zabavu, a kući odlaze s personaliziranim fotografijama."
+      description=""
       images={heroImages}
       mobileImages={heroImagesMobile}
       imageAlt="Najam photobootha Zagreb"

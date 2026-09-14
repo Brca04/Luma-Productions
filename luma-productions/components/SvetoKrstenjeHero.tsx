@@ -10,7 +10,7 @@ export default function SvetoKrstenjeHero() {
       eyebrow="Fotografija · Sveto krštenje"
       titleTop="Sveto"
       titleBottom="Krštenje"
-      description="Sveti trenutak vašeg djeteta preoblikovan u obiteljske uspomene."
+      description="Nježna uspomena na krštenje vašeg djeteta."
       images={heroImages}
       mobileImages={heroImagesMobile}
       imageAlt="Sveto krštenje"

@@ -23,51 +23,169 @@ const GOLD = "#BE9E5C";
 
 const GROUPS: Group[] = [
   {
-    label: "Paketi vjenčanja",
+    label: "Foto",
     caption: "",
+    cols: 2,
     plans: [
       {
         title: "Luma",
         accent: "#1",
-        price: "1200",
+        price: "1400",
         features: [
           "1 fotograf",
-          "Do 800 digitalno obrađenih fotografija",
-          "Web galerija s mogućnošću preuzimanja materijala",
+          "Do 1000 digitalno obrađenih fotografija",
+          "Isporuka materijala putem web link-a",
+          "Isporuka materijala na USB sticku",
+          "Isporuka materijala unutar 14 dana",
+          "Do 14 sati na terenu",
         ],
       },
       {
         title: "Luma",
         accent: "#2",
-        price: "1800",
+        price: "2200",
         features: [
-          "1 fotograf | 1 snimatelj",
-          "Do 800 digitalno obrađenih fotografija",
-          "Video cijele večeri u trajanju do 60 minuta",
-          "Web galerija s mogućnošću preuzimanja materijala",
+          "2 fotografa",
+          "Do 2000 digitalno obrađenih fotografija",
+          "Isporuka materijala putem web link-a",
+          "Isporuka materijala na USB sticku",
+          "Isporuka materijala unutar 21 dan",
+          "Do 14 sati na terenu",
         ],
       },
+    ],
+  },
+  {
+    label: "Video",
+    caption: "",
+    cols: 3,
+    plans: [
       {
         title: "Luma",
         accent: "#3",
-        price: "2400",
-        badge: "Najpopularnije",
+        price: "900",
         features: [
-          "1 fotograf | 2 snimatelja",
-          "Do 1000 digitalno obrađenih fotografija",
-          "Video cijele večeri (do 120 min) + highlight video (5 min)",
-          "Web galerija s mogućnošću preuzimanja materijala",
+          "1 snimatelj",
+          "Cinematic aftermovie u trajanju do 5 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 10 dana",
+          "Do 14 sati na terenu",
         ],
       },
       {
         title: "Luma",
         accent: "#4",
+        price: "1300",
+        features: [
+          "1 snimatelj",
+          "Video cijelog dana u trajanju do 30 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 21 dan",
+          "Do 14 sati na terenu",
+        ],
+      },
+      {
+        title: "Luma",
+        accent: "#5",
+        price: "2000",
+        features: [
+          "2 snimatelja",
+          "Video cijelog dana u trajanju do 180 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 40 dana",
+          "Do 16 sati na terenu",
+        ],
+      },
+    ],
+  },
+  {
+    label: "Mix 1",
+    caption: "",
+    cols: 3,
+    plans: [
+      {
+        title: "Luma",
+        accent: "#6",
+        price: "2000",
+        features: [
+          "1 fotograf | 1 snimatelj",
+          "Do 1000 digitalno obrađenih fotografija",
+          "Cinematic video cijelog dana u trajanju do 5 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 21 dan",
+          "Do 14 sati na terenu",
+        ],
+      },
+      {
+        title: "Luma",
+        accent: "#7",
+        price: "2400",
+        features: [
+          "1 fotograf | 1 snimatelj",
+          "Do 1000 digitalno obrađenih fotografija",
+          "Video cijelog dana u trajanju do 30 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 30 dana",
+          "Do 14 sati na terenu",
+        ],
+      },
+      {
+        title: "Luma",
+        accent: "#8",
+        price: "2800",
+        features: [
+          "1 fotograf | 2 snimatelja",
+          "Do 1000 digitalno obrađenih fotografija",
+          "Video cijelog dana u trajanju do 180 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 60 dana",
+          "Do 14 sati na terenu",
+        ],
+      },
+    ],
+  },
+  {
+    label: "Mix 2",
+    caption: "",
+    cols: 3,
+    plans: [
+      {
+        title: "Luma",
+        accent: "#9",
+        price: "2700",
+        features: [
+          "2 fotografa | 1 snimatelj",
+          "Do 2000 digitalno obrađenih fotografija",
+          "Cinematic video cijelog dana u trajanju do 5 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 21 dan",
+          "Do 14 sati na terenu",
+        ],
+      },
+      {
+        title: "Luma",
+        accent: "#10",
         price: "3000",
         features: [
+          "2 fotografa | 1 snimatelj",
+          "Do 2000 digitalno obrađenih fotografija",
+          "Video cijelog dana u trajanju do 30 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 30 dana",
+          "Do 14 sati na terenu",
+        ],
+      },
+      {
+        title: "Luma",
+        accent: "#11",
+        price: "3300",
+        features: [
           "2 fotografa | 2 snimatelja",
-          "Do 1800 digitalno obrađenih fotografija",
-          "Video cijele večeri (do 120 min) + highlight video (5 min)",
-          "Web galerija s mogućnošću preuzimanja materijala",
+          "Do 2000 digitalno obrađenih fotografija",
+          "Video cijelog dana u trajanju do 180 minuta",
+          "Isporuka videa na USB sticku",
+          "Isporuka materijala unutar 60 dana",
+          "Do 14 sati na terenu",
           "100€ popusta na photobooth",
         ],
       },
@@ -75,8 +193,8 @@ const GROUPS: Group[] = [
   },
   {
     label: "Dodatno",
-    caption: "Nadogradite paket posebnim detaljima.",
-    cols: 2,
+    caption: "",
+    cols: 3,
     plans: [
       {
         title: "Photobooth",
@@ -90,20 +208,31 @@ const GROUPS: Group[] = [
         ],
       },
       {
-        title: "Instagram reel",
-        price: "150",
-        features: ["Instagram reel u trajanju do 1 minute"],
-      },
-      {
-        title: "Zahvalnice",
+        title: "Zahvalnice 10x15",
         price: "1",
         unit: "zahvalnici",
         features: ["Personalizirane zahvalnice za vaše goste"],
       },
       {
-        title: "Dron",
+        title: "Photo book",
+        price: "Na upit",
+        features: ["Izrada foto knjige po dogovoru"],
+      },
+      {
+        title: "Guest book",
+        price: "150",
+        features: ["Knjiga dojmova za vaše goste"],
+      },
+      {
+        title: "Prekovremeni sat",
         price: "100",
-        features: ["Fotografiranje i snimanje dronom"],
+        unit: "sat",
+        features: ["Dodatni sat snimanja izvan dogovorenog paketa"],
+      },
+      {
+        title: "Instagram reel",
+        price: "100",
+        features: ["Instagram reel u trajanju do 1 minute"],
       },
     ],
   },
@@ -257,7 +386,9 @@ function Card({ plan }: { plan: Plan }) {
               color: GOLD,
             }}
           >
-            {plan.price}€{plan.unit ? ` / ${plan.unit}` : ""}
+            {/^\d+$/.test(plan.price)
+              ? `${plan.price}€${plan.unit ? ` / ${plan.unit}` : ""}`
+              : plan.price}
           </span>
           {plan.note && (
             <p
@@ -332,8 +463,11 @@ export default function VjencanjaPricing() {
               Napomena
             </span>
             <p className="text-sm text-gray-600 font-light leading-relaxed">
-              Sve cijene uključuju obradu materijala i web galeriju. Termine
-              rezervirajte na vrijeme — datumi su ograničeni.
+              Akontacija iznosi 25% od ukupne cijene i uplaćuje se po dogovoru.
+              Fotografiranje i snimanje dronom uključeno je u sve pakete bez
+              dodatne naplate, na zahtjev mladenaca. Putni troškovi
+              obračunavaju se za lokacije izvan Zagreba, prema važećem
+              cjeniku HAC-a.
             </p>
           </div>
         </div>

@@ -44,7 +44,6 @@ export default function ReserveButton() {
           color: #111;
           overflow: hidden;
           white-space: nowrap;
-          box-shadow: 0 8px 24px -6px rgba(190,158,92,0.55);
           max-width: 54px;
           padding: 0;
           -webkit-tap-highlight-color: transparent;
@@ -52,7 +51,7 @@ export default function ReserveButton() {
                       padding 0.5s cubic-bezier(0.16,1,0.3,1),
                       background 0.2s ease, box-shadow 0.2s ease;
         }
-        .fab:hover { background: #a9884a; box-shadow: 0 12px 30px -6px rgba(190,158,92,0.65); }
+        .fab:hover { background: #a9884a; }
         .fab.open { max-width: min(340px, calc(100vw - 2rem)); padding: 0 24px; }
 
         /* Desktop: restore top-right, where hover-to-expand works. */

@@ -23,15 +23,15 @@ const INFO = [
 
 // Glavni paketi ovisno o odabranoj usluzi.
 const PACKAGES: Record<string, string[]> = {
-  vjencanje: ["Luma #1", "Luma #2", "Luma #3", "Luma #4"],
+  vjencanje: ["Luma #1", "Luma #2", "Luma #3", "Luma #4", "Luma #5", "Luma #6", "Luma #7", "Luma #8", "Luma #9", "Luma #10", "Luma #11"],
   maturalna: ["Foto #1", "Foto #2", "Mix #1", "Mix #2"],
   krstenje: ["Basic", "Standard", "Premium"],
-  "sveto-krstenje": ["Osnovni", "Standard", "Premium"],
+  "sveto-krstenje": ["Luma #1", "Luma #2", "Luma #3"],
 };
 
 // Dodatci (moguć višestruki odabir) ovisno o usluzi.
 const ADDONS: Record<string, string[]> = {
-  vjencanje: ["Photobooth", "Zahvalnice", "Dron"],
+  vjencanje: ["Photobooth", "Zahvalnice", "Photo book", "Guest book", "Prekovremeni sat", "Instagram reel"],
   maturalna: ["Photobooth", "Photobook"],
 };
 
@@ -347,7 +347,7 @@ export default function KontaktClient() {
                   <button
                     type="submit"
                     disabled={status === "sending"}
-                    className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#BE9E5C] text-[#111] font-bold uppercase text-xs tracking-[0.14em] shadow-[0_8px_24px_-6px_rgba(190,158,92,0.55)] hover:bg-[#a9884a] hover:shadow-[0_12px_30px_-6px_rgba(190,158,92,0.65)] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#BE9E5C] text-[#111] font-bold uppercase text-xs tracking-[0.14em] hover:bg-[#a9884a] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {status === "sending" ? "Slanje..." : "Pošalji poruku"}
                     {status !== "sending" && (

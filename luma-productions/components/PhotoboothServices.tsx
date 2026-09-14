@@ -57,12 +57,6 @@ export default function PhotoboothServices() {
             </h2>
             <div className="w-12 h-px bg-[#BE9E5C] mt-6" />
           </div>
-          <div className="max-w-2xl lg:pt-2">
-            <p className="text-lg text-gray-600 leading-[1.8] font-light">
-              LumaProductions photobooth uključuje sve što vam treba za zabavan
-              trenutak fotkanja — od instant ispisa do online galerije.
-            </p>
-          </div>
         </div>
 
         {/* Tabs + content */}

@@ -40,17 +40,15 @@ export default function Vjencanja() {
             <div className="space-y-6 max-w-2xl lg:pt-2">
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
                 Vjenčanje je najvažniji dan u vašem životu, i naša misija je
-                uhvatiti svaki poseban trenutak - od prvih suza radosnica do
-                posljedneg plesa. S godinama iskustva i strašću za pričanjem
+                uhvatiti svaki poseban trenutak, od prvih suza radosnica do
+                posljednjeg plesa. S godinama iskustva i strašću za pričanjem
                 priča, stvaramo fotografije koje će vam dozvoliti da ponovno
-                doživite emocije vašeg velikog dana.
+                doživite emocije vašeg najvažnijeg dana.
               </p>
               <p className="text-lg text-gray-600 leading-[1.8] font-light">
                 Naš pristup kombinira diskretnost s kreativnošću, dopuštajući
-                vam da uživate u svakom trenutku dok mi hvatamo autentične
-                trenutke ljubavi, smijeha i radosti. Od intimate portreta do
-                velikih grupnih fotografija, pokrivamo svaki aspekt vašeg
-                slavlja.
+                Vam da uživate u svakom trenutku dok mi hvatamo jedinstvene
+                trenutke ljubavi, smijeha i radosti.
               </p>
             </div>
           </div>
