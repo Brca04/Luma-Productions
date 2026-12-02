@@ -282,6 +282,16 @@ function Card({ plan }: { plan: Plan }) {
           >
             {plan.price}€ / {plan.unit}
           </span>
+          <p
+            style={{
+              fontSize: "11.5px",
+              color: "rgba(0,0,0,0.45)",
+              lineHeight: 1.5,
+              margin: "6px 0 0",
+            }}
+          >
+            cijena na dan 10.9.2026.: {plan.price}€ / {plan.unit}
+          </p>
           {plan.note && (
             <p
               style={{

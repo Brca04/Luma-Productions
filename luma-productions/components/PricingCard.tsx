@@ -167,6 +167,14 @@ export default function PricingCard({ plan }: PricingCardProps) {
           }}>
             {plan.price}
           </span>
+          <p style={{
+            fontSize: '11.5px',
+            color: 'rgba(0,0,0,0.45)',
+            lineHeight: 1.5,
+            margin: '8px 0 0',
+          }}>
+            cijena na dan 10.9.2026.: {plan.price}
+          </p>
         </motion.div>
       </div>
     </motion.div>
